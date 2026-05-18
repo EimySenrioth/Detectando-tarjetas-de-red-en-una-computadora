@@ -1,0 +1,18 @@
+Ejecutar Ping (Ping_8)
+java TCP.Ping_8
+
+Ejecutar Validador de IP (ValidateIP_9)
+java TCP.ValidateIP_9
+
+eg 192.168.1.48
+
+Ejecutar Detector de Interfaces de Red
+java TCP.NetworkInterfaceEjemplo_10
+
+ Ejecutar Web Scraping (WebScraping_11_1)
+ java TCP.WebScraping_11_1
+
+
+ principal
+
+ java principal.NetworkInterfaceEjemplo_10
